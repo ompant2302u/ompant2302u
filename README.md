@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **MERN Stack, React, Python**
 
-- 👨‍💻 All of my projects are available at [https://ompant2302u.github.io/Portfolio/](https://ompant2302u.github.io/Portfolio/)
+- 👨‍💻 All of my projects are available at [omprakashpant.com.np](https://ompant2302u.github.io/Portfolio/)
 
 - 📫 How to reach me **ompant229@gmail.com**
 
